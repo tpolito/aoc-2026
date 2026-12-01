@@ -1,0 +1,16 @@
+{
+  "name": "aoc-2026",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "scaffold": "node --env-file-if-exists=.env index.ts --day",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "typescript": "^5"
+  }
+}

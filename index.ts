@@ -21,7 +21,7 @@ const rawInput = await fetch(
     headers: {
       cookie: `session=${process.env.AOC_SESSION}`, // session cookie value from aoc website
     },
-  }
+  },
 );
 
 const realInput = rawInput.status === 200 ? await rawInput.text() : null;
@@ -54,7 +54,7 @@ try {
   console.error(e);
 }
 `,
-  { flag: "wx" }
+  { flag: "wx" },
 ).catch(() => console.log("index.ts already exists, skipping"));
 
 await writeFile(
@@ -71,7 +71,7 @@ export const part2 = (rawInput: string) => {
   return parsedInput;
 };
 `,
-  { flag: "wx" }
+  { flag: "wx" },
 ).catch(() => console.log("solution.ts already exists, skipping"));
 
 console.log("Done!");
